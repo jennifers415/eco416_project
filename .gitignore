@@ -1,0 +1,31 @@
+# Repository-wide ignores (blockchain/ and frontend/ have their own .gitignore too)
+
+# Dependencies
+node_modules/
+
+# Build output and caches
+dist/
+coverage/
+blockchain/artifacts/
+blockchain/cache/
+blockchain/types/
+
+# Local demo snapshot ID (machine-specific, written by deploy.ts)
+blockchain/.demo-snapshot.json
+
+# Secrets and local environment files (never commit keys)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
